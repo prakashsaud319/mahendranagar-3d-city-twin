@@ -1,44 +1,20 @@
 # Mahendranagar 3D City Twin
 
-Built by **Prakash Saud** — B.Arch. student at Far-Western University, Mahendranagar, Nepal. Portfolio: https://www.saudprakash.com.np · LinkedIn: https://www.linkedin.com/in/prakashsaud
+**Live:** https://mahendranagar-3d-city-twin.vercel.app
 
-An interactive 3D digital twin of Mahendranagar (Bhimdatta), Kanchanpur, built on **real OpenStreetMap data** — the city where I study architecture and map with Far Western University YouthMappers.
+An interactive 3D twin of Mahendranagar, Nepal, built from real OpenStreetMap data: 33,989 building footprints, 1,620 roads, 596 waterways, 404 land-use polygons and the Mahakali River in its true position west/northwest of the city.
 
-> Building footprints © OpenStreetMap contributors. Heights modelled where untagged — not survey data.
+## Realism upgrade
 
-## Real data, not a stylised toy
+- Every house keeps its real footprint, position and orientation, with procedural facade detail: doors, framed windows with glass variation, floor bands and varied wall colours.
+- 10,240 gabled tin roofs, 6,605 parapets and 8,047 roof water tanks, seeded per building so each house keeps its identity.
+- Around 650 buildings near the bus station/market get full 3D detail: doors, balconies with railings, external staircases, shopfronts with awnings/signboards, compound walls and gates.
+- Living city: buses, cars, autos and motorbikes on real roads, pedestrians, 1,500 trees, streetlights, road markings, zebra crossings, animated Mahakali River, clouds and birds.
+- Quality Auto/High/Balanced control and Street detail toggle for smooth performance on phone and desktop.
+- Sun slider with seasons/shadows, guided tour, landmark labels, layer toggles, English/नेपाली.
 
-Fetched from OpenStreetMap (Overpass API) and embedded in the page:
+## Data honesty
 
-- **33,989 real building footprints** extruded from their actual OSM polygons (bbox lat 28.93–29.00, lon 80.13–80.23); heights from OSM tags where present, otherwise modelled by type/footprint and labelled modelled
-- **1,620 real roads** with width by class, including the correctly placed Mahendra Highway (NH01)
-- **596 waterways + 404 land-use polygons**
-- **Mahakali River in its true position** — rendered from its real OSM multipolygon, several kilometres west/northwest of the city on the India border
-- **Landmarks at real OSM coordinates** — Far-Western University School of Engineering, Mahakali Zonal Hospital, Bus Station, Bhimdatta Municipality Office, Airport, Highway, River
+Building footprints, roads and river © OpenStreetMap contributors. Heights are modelled where OSM has no tag. Facade, staircase, vehicle and pedestrian detail is modelled procedurally in Nepali Terai character — it is not copied house-by-house from Google Earth and is not survey data.
 
-## What it does
-
-Open `index.html` in any browser:
-
-- **Orbit, zoom and pan** the real city; autos drive the actual highway geometry
-- **Clickable landmark labels** with info panels and camera fly-to; labels declutter against UI panels on phone and desktop
-- **Sun slider + winter/summer toggle** — real solar-position math; shadows swing west in the morning, east in the evening, longer in winter
-- **Layer toggles** — labels, trees, traffic, X-ray wireframe
-- **Guided tour** through every landmark
-- **English / नेपाली toggle**
-
-## Why
-
-Far-Western Nepal rarely appears in 3D city models. This twin connects my architecture studies, GIS/OpenStreetMap mapping and sun/shadow analysis into one explorable model of my own city — a starting point for planning conversations, not a survey product.
-
-## Related projects
-
-- [SunPath Nepal](https://github.com/prakashsaud319/sunpath-nepal) — sun & shadow planner for homes
-- [Ghar Design Studio](https://github.com/prakashsaud319/ghar-design-studio) — Nepali home floor-plan generator
-- [Sajilo Sawari](https://github.com/prakashsaud319/sajilo-sawari) — auto-rickshaw ride-hailing for Mahendranagar & Dhangadhi
-- [MeshLink](https://github.com/prakashsaud319/meshlink-offline-disaster-messaging) — offline disaster mesh messaging
-
-## Author
-
-Prakash Saud — B.Arch. student, Far-Western University, Mahendranagar, Nepal.
-Portfolio: https://www.saudprakash.com.np · LinkedIn: https://www.linkedin.com/in/prakashsaud · GitHub: https://github.com/prakashsaud319
+Built by [Prakash Saud](https://www.saudprakash.com.np) — B.Arch. student, Far-Western University, Mahendranagar.
